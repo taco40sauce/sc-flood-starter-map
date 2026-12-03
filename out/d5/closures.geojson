@@ -14,21 +14,6 @@
     "name": "Road closed: trees or debris down"
    },
    "type": "Feature"
-  },
-  {
-   "geometry": {
-    "coordinates": [
-     -80.215218,
-     32.99805
-    ],
-    "type": "Point"
-   },
-   "properties": {
-    "county": "DORCHESTER",
-    "description": "**MAIN STREET: From doty avenue (MP 12.33) to west richardson (MP 12.41)**\nDorchester County\nAnnual tree lighting at Hutchinson Square. US 17 will be closed from 4:00 pm until 9:00 pm. Local municipality responsible to direct traffic as needed.\nSince 12/01/2026\nSource: SCDOT road conditions",
-    "name": "Road closed: trees or debris down"
-   },
-   "type": "Feature"
   }
  ],
  "type": "FeatureCollection"
