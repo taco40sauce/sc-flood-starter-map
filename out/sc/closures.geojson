@@ -3,21 +3,6 @@
   {
    "geometry": {
     "coordinates": [
-     -80.007265,
-     33.193558
-    ],
-    "type": "Point"
-   },
-   "properties": {
-    "county": "BERKELEY",
-    "description": "**E MAIN STREET: From Library Street (MP 23.7) to E Railroad Street (MP 24)**\nBerkeley County\nChristmas Tree Lighting and Festival\nSince 12/04/2026\nSource: SCDOT road conditions",
-    "name": "Road closed: trees or debris down"
-   },
-   "type": "Feature"
-  },
-  {
-   "geometry": {
-    "coordinates": [
      -82.253937,
      35.094781
     ],
