@@ -18,21 +18,6 @@
   {
    "geometry": {
     "coordinates": [
-     -80.853933,
-     32.724088
-    ],
-    "type": "Point"
-   },
-   "properties": {
-    "county": "HAMPTON",
-    "description": "**INTERSTATE-95: From MP 39 to MP 40.51**\nHampton County\n18 wheeler accident in median in trees. Closing left lane for Hwy Patrol for wrecker service to get truck out. Emergency Condition\nSince 12/10/2026\nSource: SCDOT road conditions",
-    "name": "Partly blocked: trees or debris down"
-   },
-   "type": "Feature"
-  },
-  {
-   "geometry": {
-    "coordinates": [
      -81.48312,
      33.972827
     ],
