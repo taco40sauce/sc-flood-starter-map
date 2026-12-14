@@ -104,6 +104,21 @@
     "name": "Road closed: flooding"
    },
    "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -82.144442,
+     35.187974
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "county": "SPARTANBURG",
+    "description": "**OLD MILL RD: From Old Mill Rd (MP 0) to S-128 (MP 1.26)**\nSpartanburg County\nClosed due to flooding. Emergency Condition\nSince 12/14/2026\nSource: SCDOT road conditions",
+    "name": "Road closed: flooding"
+   },
+   "type": "Feature"
   }
  ],
  "type": "FeatureCollection"
