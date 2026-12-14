@@ -408,8 +408,8 @@
     "area": "Berkeley, SC; Charleston, SC",
     "event": "Flood Warning",
     "expires": "2026-12-14T13:00:00-05:00",
-    "headline": "Flood Warning issued December 14 at 9:57AM EST until December 14 at 1:00PM EST by NWS Charleston SC",
-    "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+    "headline": "Flood Warning issued December 14 at 12:53PM EST until December 14 at 1:00PM EST by NWS Charleston SC",
+    "instruction": "",
     "name": "Flood Warning"
    },
    "type": "Feature"
