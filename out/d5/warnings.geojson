@@ -187,8 +187,8 @@
    "properties": {
     "area": "Berkeley, SC; Georgetown, SC; Williamsburg, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-17T09:30:00-05:00",
-    "headline": "Flood Warning issued December 16 at 9:29AM EST by NWS Charleston SC",
+    "expires": "2026-12-17T14:15:00-05:00",
+    "headline": "Flood Warning issued December 16 at 2:03PM EST by NWS Charleston SC",
     "instruction": "",
     "name": "Flood Warning"
    },
