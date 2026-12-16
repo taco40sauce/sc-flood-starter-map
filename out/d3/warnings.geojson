@@ -85,9 +85,9 @@
    "properties": {
     "area": "Calhoun, SC; Lexington, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-19T14:00:00-05:00",
-    "headline": "Flood Warning issued December 15 at 7:11PM EST until December 19 at 2:00PM EST by NWS Columbia SC",
-    "instruction": "Residents and those with interests near the river should monitor\nrising water levels and take action if necessary.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Wednesday evening at 715 PM EST.",
+    "expires": "2026-12-19T05:21:00-05:00",
+    "headline": "Flood Warning issued December 15 at 8:45PM EST until December 19 at 5:21AM EST by NWS Columbia SC",
+    "instruction": "Caution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Wednesday morning at 845 AM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
@@ -123,9 +123,9 @@
    "properties": {
     "area": "Calhoun, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-20T07:00:00-05:00",
-    "headline": "Flood Warning issued December 15 at 10:38AM EST until December 20 at 7:00AM EST by NWS Columbia SC",
-    "instruction": "Residents and those with interests near the river should monitor\nrising water levels and take action if necessary.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 1045 PM EST.",
+    "expires": "2026-12-20T01:00:00-05:00",
+    "headline": "Flood Warning issued December 15 at 8:45PM EST until December 20 at 1:00AM EST by NWS Columbia SC",
+    "instruction": "Residents and those with interests near the river should monitor\nrising water levels and take action if necessary.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Wednesday evening at 845 PM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
