@@ -85,9 +85,9 @@
    "properties": {
     "area": "Calhoun, SC; Lexington, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-19T13:51:00-05:00",
-    "headline": "Flood Warning issued December 15 at 10:38AM EST until December 19 at 1:51PM EST by NWS Columbia SC",
-    "instruction": "Residents and those with interests near the river should monitor\nrising water levels and take action if necessary.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 1045 PM EST.",
+    "expires": "2026-12-19T14:00:00-05:00",
+    "headline": "Flood Warning issued December 15 at 7:11PM EST until December 19 at 2:00PM EST by NWS Columbia SC",
+    "instruction": "Residents and those with interests near the river should monitor\nrising water levels and take action if necessary.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Wednesday evening at 715 PM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
