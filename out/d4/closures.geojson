@@ -10,7 +10,7 @@
    },
    "properties": {
     "county": "HORRY",
-    "description": "**HWY 57 NORTH: From REDIMIX RD (LOCAL) (MP 3.12) to STONEEDGE (LOCAL) (MP 3.82)**\nHorry County\nClosed due to downed power lines. Emergency Condition\nSince 12/16/2026\nSource: SCDOT road conditions",
+    "description": "**HWY 57 NORTH: From REDI MIX ROAD (LOCAL) (MP 3.12) to SEAFORD DRIVE (LOCAL) (MP 3.82)**\nHorry County\nClosed due to downed power lines. Emergency Condition\nSince 12/16/2026\nSource: SCDOT road conditions",
     "name": "Road closed: power lines down"
    },
    "type": "Feature"
