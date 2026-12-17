@@ -85,9 +85,9 @@
    "properties": {
     "area": "Calhoun, SC; Lexington, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-19T01:36:00-05:00",
-    "headline": "Flood Warning issued December 16 at 11:09AM EST until December 19 at 1:36AM EST by NWS Columbia SC",
-    "instruction": "Residents and those with interests near the river should monitor\nrising water levels and take action if necessary.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 1115 PM EST.",
+    "expires": "2026-12-18T21:10:00-05:00",
+    "headline": "Flood Warning issued December 16 at 7:54PM EST until December 18 at 9:10PM EST by NWS Columbia SC",
+    "instruction": "Residents and those with interests near the river should monitor\nrising water levels and take action if necessary.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Thursday morning at 800 AM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
@@ -123,9 +123,9 @@
    "properties": {
     "area": "Calhoun, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-19T22:00:00-05:00",
-    "headline": "Flood Warning issued December 16 at 11:09AM EST until December 19 at 10:00PM EST by NWS Columbia SC",
-    "instruction": "Residents and those with interests near the river should monitor\nrising water levels and take action if necessary.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 1115 PM EST.",
+    "expires": "2026-12-19T23:48:00-05:00",
+    "headline": "Flood Warning issued December 16 at 7:54PM EST until December 19 at 11:48PM EST by NWS Columbia SC",
+    "instruction": "Residents and those with interests near the river should monitor\nrising water levels and take action if necessary.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Thursday morning at 800 AM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
