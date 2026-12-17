@@ -1,20 +1,4 @@
 {
- "features": [
-  {
-   "geometry": {
-    "coordinates": [
-     -78.682357,
-     33.885642
-    ],
-    "type": "Point"
-   },
-   "properties": {
-    "county": "HORRY",
-    "description": "**HWY 57 NORTH: From REDI MIX ROAD (LOCAL) (MP 3.12) to SEAFORD DRIVE (LOCAL) (MP 3.82)**\nHorry County\nClosed due to downed power lines. Emergency Condition\nSince 12/16/2026\nSource: SCDOT road conditions",
-    "name": "Road closed: power lines down"
-   },
-   "type": "Feature"
-  }
- ],
+ "features": [],
  "type": "FeatureCollection"
 }
