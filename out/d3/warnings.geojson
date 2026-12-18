@@ -1,43 +1,4 @@
 {
- "features": [
-  {
-   "geometry": {
-    "coordinates": [
-     [
-      [
-       -80.83,
-       33.8
-      ],
-      [
-       -80.85,
-       33.77
-      ],
-      [
-       -80.91,
-       33.8
-      ],
-      [
-       -80.9,
-       33.84
-      ],
-      [
-       -80.83,
-       33.8
-      ]
-     ]
-    ],
-    "type": "Polygon"
-   },
-   "properties": {
-    "area": "Calhoun, SC; Richland, SC",
-    "event": "Flood Warning",
-    "expires": "2026-12-19T14:23:00-05:00",
-    "headline": "Flood Warning issued December 18 at 1:24AM EST until December 19 at 2:23PM EST by NWS Columbia SC",
-    "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued early this morning at 230 AM EST.",
-    "name": "Flood Warning"
-   },
-   "type": "Feature"
-  }
- ],
+ "features": [],
  "type": "FeatureCollection"
 }
