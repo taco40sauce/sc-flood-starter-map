@@ -1,4 +1,107 @@
 {
- "features": [],
+ "features": [
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       -81.874794,
+       35.184013
+      ],
+      [
+       -81.811996,
+       35.068512
+      ],
+      [
+       -81.805893,
+       35.056213
+      ],
+      [
+       -81.806394,
+       35.048153
+      ],
+      [
+       -81.834909,
+       35.036631
+      ],
+      [
+       -81.884513,
+       35.02424
+      ],
+      [
+       -81.929546,
+       35.000563
+      ],
+      [
+       -81.963924,
+       34.990046
+      ],
+      [
+       -81.987756,
+       34.97329
+      ],
+      [
+       -82.017306,
+       34.965004
+      ],
+      [
+       -82.056193,
+       34.959754
+      ],
+      [
+       -82.068254,
+       34.950612
+      ],
+      [
+       -82.080224,
+       34.932586
+      ],
+      [
+       -82.122036,
+       34.904536
+      ],
+      [
+       -82.149212,
+       34.898667
+      ],
+      [
+       -82.163289,
+       34.890793
+      ],
+      [
+       -82.193785,
+       34.885241
+      ],
+      [
+       -82.22525027159651,
+       34.871732549197844
+      ],
+      [
+       -82.216293,
+       35.195614
+      ],
+      [
+       -81.9692,
+       35.188812
+      ],
+      [
+       -81.874794,
+       35.184013
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "area": "Rabun; Habersham; Stephens; Haywood; Buncombe; Northern Jackson; Macon; Southern Jackson; Transylvania; Henderson; Rutherford Mountains; Greater Rutherford; Polk Mountains; Eastern Polk; Oconee Mountains; Pickens Mountains; Greenville Mountains; Greater Oconee; Greater Pickens; Central Greenville; Northern Spartanburg",
+    "event": "Flood Watch",
+    "expires": "2026-12-24T13:00:00-05:00",
+    "headline": "Flood Watch issued December 22 at 11:11AM EST until December 24 at 1:00PM EST by NWS Greenville-Spartanburg SC",
+    "instruction": "A Flood Watch means there is a potential for flooding based on\ncurrent forecasts. Please monitor the latest forecasts and be alert\nfor possible Flood Warnings. Those living in areas prone to flooding\nshould be prepared to take action should flooding develop.\n\nRainfall of more than five inches in similar storms has been\nassociated with an increased risk of landslides, especially\nfast-moving debris flows and debris slides. If you live on a\nmountainside or in a cove at the base of a mountain, especially near\na stream, be ready to leave in advance of the storm and follow\nevacuation orders from local officials. Consider postponing travel\nalong mountain roads during the heavy rainfall event.",
+    "name": "Flood Watch"
+   },
+   "type": "Feature"
+  }
+ ],
  "type": "FeatureCollection"
 }
