@@ -85,9 +85,9 @@
    "properties": {
     "area": "Calhoun, SC; Lexington, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-28T01:00:00-05:00",
-    "headline": "Flood Warning issued December 23 at 11:18AM EST until December 28 at 1:00AM EST by NWS Columbia SC",
-    "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 1130 PM EST.",
+    "expires": "2026-12-28T01:27:00-05:00",
+    "headline": "Flood Warning issued December 23 at 5:52PM EST until December 28 at 1:27AM EST by NWS Columbia SC",
+    "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Thursday morning at 700 AM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
@@ -123,9 +123,9 @@
    "properties": {
     "area": "Calhoun, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-23T23:30:00-05:00",
-    "headline": "Flood Warning issued December 23 at 11:18AM EST by NWS Columbia SC",
-    "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 1130 PM EST.",
+    "expires": "2026-12-24T07:00:00-05:00",
+    "headline": "Flood Warning issued December 23 at 5:52PM EST by NWS Columbia SC",
+    "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Thursday morning at 700 AM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
