@@ -22,6 +22,25 @@ map. See [SETUP-GUIDE.md](SETUP-GUIDE.md).
 
 Built by KC4RC / Kershaw County ARES. Open source (MIT).
 
+## Your district's version
+
+Want to build on these maps, for example county maps with creek crossings and
+local road reports? You don't need permission, and you won't change anything
+here.
+
+1. **Make your own copy.** Click **Use this template** for a clean copy
+   (recommended), or **Fork** to keep a link to this repo. You need a free
+   GitHub account.
+2. **Follow the [setup guide](SETUP-GUIDE.md)** to add your counties.
+3. **Show it off.** Post your map links in
+   [Discussions → Show and tell](https://github.com/taco40sauce/sc-flood-starter-map/discussions/categories/show-and-tell)
+   so other districts can see what you built.
+
+Improvements that would help everyone, such as a bug fix or a better filter,
+can come back as a **pull request**. Nothing changes here unless it's reviewed
+and accepted. Questions or requests for help:
+[Issues](https://github.com/taco40sauce/sc-flood-starter-map/issues).
+
 ## What the maps show
 
 | Layer | Symbol | Source |
