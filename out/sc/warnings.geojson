@@ -5,52 +5,6 @@
     "coordinates": [
      [
       [
-       -79.73,
-       34.29
-      ],
-      [
-       -79.67,
-       34.31
-      ],
-      [
-       -79.63,
-       34.23
-      ],
-      [
-       -79.75,
-       34.22
-      ],
-      [
-       -79.84,
-       34.28
-      ],
-      [
-       -79.79,
-       34.32
-      ],
-      [
-       -79.73,
-       34.29
-      ]
-     ]
-    ],
-    "type": "Polygon"
-   },
-   "properties": {
-    "area": "Darlington, SC; Florence, SC",
-    "event": "Flood Warning",
-    "expires": "2026-12-28T15:00:00-05:00",
-    "headline": "Flood Warning issued December 24 at 9:52PM EST until December 28 at 3:00PM EST by NWS Wilmington NC",
-    "instruction": "",
-    "name": "Flood Warning"
-   },
-   "type": "Feature"
-  },
-  {
-   "geometry": {
-    "coordinates": [
-     [
-      [
        -80.92,
        33.87
       ],
@@ -131,9 +85,9 @@
    "properties": {
     "area": "Calhoun, SC; Lexington, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-29T08:20:00-05:00",
-    "headline": "Flood Warning issued December 24 at 2:21PM EST until December 29 at 8:20AM EST by NWS Columbia SC",
-    "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued late tonight at 230 AM EST.",
+    "expires": "2026-12-29T01:45:00-05:00",
+    "headline": "Flood Warning issued December 24 at 10:09PM EST until December 29 at 1:45AM EST by NWS Columbia SC",
+    "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Friday morning at 1015 AM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
@@ -169,9 +123,55 @@
    "properties": {
     "area": "Calhoun, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-30T04:36:00-05:00",
-    "headline": "Flood Warning issued December 24 at 2:21PM EST until December 30 at 4:36AM EST by NWS Columbia SC",
-    "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued late tonight at 230 AM EST.",
+    "expires": "2026-12-29T19:00:00-05:00",
+    "headline": "Flood Warning issued December 24 at 10:09PM EST until December 29 at 7:00PM EST by NWS Columbia SC",
+    "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Friday morning at 1015 AM EST.",
+    "name": "Flood Warning"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      [
+       -79.73,
+       34.29
+      ],
+      [
+       -79.67,
+       34.31
+      ],
+      [
+       -79.63,
+       34.23
+      ],
+      [
+       -79.75,
+       34.22
+      ],
+      [
+       -79.84,
+       34.28
+      ],
+      [
+       -79.79,
+       34.32
+      ],
+      [
+       -79.73,
+       34.29
+      ]
+     ]
+    ],
+    "type": "Polygon"
+   },
+   "properties": {
+    "area": "Darlington, SC; Florence, SC",
+    "event": "Flood Warning",
+    "expires": "2026-12-28T15:00:00-05:00",
+    "headline": "Flood Warning issued December 24 at 9:52PM EST until December 28 at 3:00PM EST by NWS Wilmington NC",
+    "instruction": "",
     "name": "Flood Warning"
    },
    "type": "Feature"
