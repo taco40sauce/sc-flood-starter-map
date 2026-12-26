@@ -85,9 +85,9 @@
    "properties": {
     "area": "Calhoun, SC; Lexington, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-28T13:36:00-05:00",
-    "headline": "Flood Warning issued December 26 at 5:49AM EST until December 28 at 1:36PM EST by NWS Columbia SC",
-    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 600 PM EST.",
+    "expires": "2026-12-28T14:48:00-05:00",
+    "headline": "Flood Warning issued December 26 at 1:23PM EST until December 28 at 2:48PM EST by NWS Columbia SC",
+    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Sunday afternoon at 130 PM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
@@ -123,9 +123,9 @@
    "properties": {
     "area": "Calhoun, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-29T05:00:00-05:00",
-    "headline": "Flood Warning issued December 26 at 5:49AM EST until December 29 at 5:00AM EST by NWS Columbia SC",
-    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 600 PM EST.",
+    "expires": "2026-12-29T16:36:00-05:00",
+    "headline": "Flood Warning issued December 26 at 1:23PM EST until December 29 at 4:36PM EST by NWS Columbia SC",
+    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Sunday afternoon at 130 PM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
