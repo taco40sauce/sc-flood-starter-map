@@ -85,9 +85,9 @@
    "properties": {
     "area": "Calhoun, SC; Lexington, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-28T18:00:00-05:00",
-    "headline": "Flood Warning issued December 25 at 6:21PM EST until December 28 at 6:00PM EST by NWS Columbia SC",
-    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Saturday morning at 700 AM EST.",
+    "expires": "2026-12-28T13:36:00-05:00",
+    "headline": "Flood Warning issued December 25 at 11:04PM EST until December 28 at 1:36PM EST by NWS Columbia SC",
+    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Saturday morning at 1115 AM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
@@ -123,9 +123,9 @@
    "properties": {
     "area": "Calhoun, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-29T13:00:00-05:00",
-    "headline": "Flood Warning issued December 25 at 6:21PM EST until December 29 at 1:00PM EST by NWS Columbia SC",
-    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Saturday morning at 700 AM EST.",
+    "expires": "2026-12-29T05:00:00-05:00",
+    "headline": "Flood Warning issued December 25 at 11:04PM EST until December 29 at 5:00AM EST by NWS Columbia SC",
+    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Saturday morning at 1115 AM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
