@@ -85,9 +85,9 @@
    "properties": {
     "area": "Calhoun, SC; Lexington, SC; Richland, SC",
     "event": "Flood Warning",
-    "expires": "2026-12-30T19:00:00-05:00",
-    "headline": "Flood Warning issued December 29 at 5:04PM EST until December 30 at 7:00PM EST by NWS Columbia SC",
-    "instruction": "",
+    "expires": "2026-12-31T07:00:00-05:00",
+    "headline": "Flood Warning issued December 30 at 10:45AM EST until December 31 at 7:00AM EST by NWS Columbia SC",
+    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 1045 PM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
@@ -124,8 +124,8 @@
     "area": "Calhoun, SC; Richland, SC",
     "event": "Flood Warning",
     "expires": "2026-12-31T13:00:00-05:00",
-    "headline": "Flood Warning issued December 29 at 5:04PM EST until December 31 at 1:00PM EST by NWS Columbia SC",
-    "instruction": "",
+    "headline": "Flood Warning issued December 30 at 10:45AM EST until December 31 at 1:00PM EST by NWS Columbia SC",
+    "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 1045 PM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
