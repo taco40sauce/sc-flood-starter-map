@@ -111,9 +111,9 @@
    "properties": {
     "area": "Florence, SC; Marion, SC",
     "event": "Flood Warning",
-    "expires": "2027-01-04T19:00:00-05:00",
-    "headline": "Flood Warning issued January 1 at 7:14AM EST until January 4 at 7:00PM EST by NWS Wilmington NC",
-    "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued this evening at 715 PM EST.",
+    "expires": "2027-01-04T22:00:00-05:00",
+    "headline": "Flood Warning issued January 1 at 9:06AM EST until January 4 at 10:00PM EST by NWS Wilmington NC",
+    "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at water.noaa.gov/wfo/ilm .\n\nThe next statement will be issued this evening at 1115 PM EST.",
     "name": "Flood Warning"
    },
    "type": "Feature"
